@@ -123,7 +123,7 @@ The notebooks were developed and run on **Google Colab with a T4 GPU**. The firs
 To run elsewhere:
 
 ```bash
-git clone https://github.com/<user>/mangrove-blue-carbon-jazan.git
+git clone https://github.com/mona-9i/mangrove-blue-carbon-jazan.git
 cd mangrove-blue-carbon-jazan
 pip install -r requirements.txt
 ```
