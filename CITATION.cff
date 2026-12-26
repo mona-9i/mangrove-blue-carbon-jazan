@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Deep Learning Framework for Blue Carbon Estimation in Arid Mangrove Ecosystems: Integrating Vision Transformers and Multi-Sensor Remote Sensing"
+type: software
+authors:
+  - family-names: "Al-anzi"
+    given-names: "Mona Hameed"
+    affiliation: "College of Computer Sciences and Information Technology, King Faisal University"
+date-released: 2026-12-26
+license: MIT
+keywords:
+  - blue carbon
+  - mangroves
+  - remote sensing
+  - vision transformer
+  - Sentinel-1
+  - Sentinel-2
+  - spatial cross-validation

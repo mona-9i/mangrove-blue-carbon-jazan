@@ -1,0 +1,6 @@
+Cells,n,Hybrid R2,Hybrid Pearson r,SVR R2
+All mapped cells except the 145 training cells,237,0.156,0.44,0.116
+More than 1 km from any training cell,63,-49.754,0.353,-23.564
+Inside the area of applicability,199,0.133,0.46,0.094
+Features from the same pixels as training (source 0),73,0.389,0.646,0.321
+SOC or CanopyHeight gap-filled (source 2),157,-0.06,0.215,-0.131

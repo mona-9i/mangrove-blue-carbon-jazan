@@ -1,0 +1,6 @@
+Model,Standard 5-fold,Buffered 1 km,Buffered 2 km,Latitudinal bands
+Mean-only baseline,-0.072,-0.087,-0.102,-0.116
+SVR (fixed settings),0.329,0.177,0.165,0.427
+"SVR, nested-tuned (inner CV with the same separation rule)",0.389,0.182,0.144,0.368
+Tabular MLP,0.293,0.335,0.195,0.357
+CNN + ViT hybrid (enhanced patches),0.387,0.308,0.076,0.267
