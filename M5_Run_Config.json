@@ -1,0 +1,54 @@
+{
+  "cells": 145,
+  "blocks": 48,
+  "folds": "identical to M4_Split_Assignment.csv (v7)",
+  "held_out_cells_per_fold": [
+    30,
+    29,
+    33,
+    16,
+    37
+  ],
+  "seeds_per_fold_neural": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "enhancer": {
+    "setting": "C (6 conv layers, 32 channels)",
+    "source": "loaded from enhancer_residual.pth (v7 weights)"
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "max_epochs": 200,
+    "early_stopping_patience": 25,
+    "huber_delta": 1.0
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "unit": "spatial block (0.02 deg)"
+  },
+  "nested_cv": {
+    "inner_folds": 4,
+    "random_search_iterations": 25,
+    "embedding_search_iterations": 12
+  },
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "timm": "1.0.32",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "rasterio": "1.5.2",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10"
+  },
+  "device": "cuda",
+  "gpu": "Tesla T4"
+}

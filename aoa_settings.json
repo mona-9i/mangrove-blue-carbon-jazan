@@ -1,0 +1,26 @@
+{
+  "method": "Dissimilarity index (Meyer and Pebesma 2021), unweighted",
+  "features": [
+    "VV",
+    "VH",
+    "VV_VH",
+    "NDVI",
+    "EVI",
+    "NDRE1",
+    "CIre",
+    "NDWI",
+    "NDMI",
+    "GLCM_contrast",
+    "GLCM_entropy",
+    "CanopyHeight",
+    "SOC"
+  ],
+  "standardisation": "z-score with the mean and standard deviation of the 145 training cells",
+  "distance": "Euclidean distance in the standardised 13-feature space",
+  "DI": "distance to the nearest training cell divided by the mean pairwise distance between training cells",
+  "training_DI": "for each training cell, distance to the nearest training cell in another outer fold, divided by the same mean",
+  "threshold_rule": "upper outlier limit of the training DI: Q75 + 1.5 x IQR",
+  "inside_AOA": "DI <= threshold",
+  "threshold_value": 0.5238,
+  "share_of_mapped_cells_inside_AOA": 0.8264
+}

@@ -1,0 +1,29 @@
+{
+  "EVI": {
+    "formula": "EVI = 2.5 * (NIR - RED) / (NIR + 6 * RED - 7.5 * BLUE + 1)",
+    "bands": {
+      "NIR": "B8",
+      "RED": "B4",
+      "BLUE": "B2"
+    },
+    "input": "Sentinel-2 Level-1C harmonized (COPERNICUS/S2_HARMONIZED), 2023, scenes with < 10% cloud, median, divided by 10000",
+    "coefficients": {
+      "G": 2.5,
+      "C1": 6,
+      "C2": 7.5,
+      "L": 1
+    }
+  },
+  "GLCM": {
+    "band": "Sentinel-2 B8 (NIR), 2023 median composite, reflectance / 10000",
+    "quantisation": "unitScale(0, 0.5), clamp(0, 1), x 255, integer: 256 grey levels",
+    "function": "ee.Image.glcmTexture(size = 3)",
+    "window": "7 x 7 pixels (size 3 = radius 3), 70 m x 70 m at 10 m",
+    "offsets": "default kernel: distance 1 pixel, four directions (-1,-1), (0,-1), (1,-1), (-1,0) = 135, 90, 45 and 0 degrees",
+    "directional_combination": "average = true (default): mean of the four directions",
+    "metrics_used": {
+      "GLCM_contrast": "B8_contrast",
+      "GLCM_entropy": "B8_ent"
+    }
+  }
+}
